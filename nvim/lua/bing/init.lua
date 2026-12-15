@@ -1,4 +1,3 @@
-require("bing.remap")
-require("bing.lazy")
-require("bing.settings")
-
+require("bing/settings")
+require("bing/remap")
+require("bing/plugins")
